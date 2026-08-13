@@ -1,0 +1,3 @@
+import Link from"next/link";
+const menu=[['Genel bakış','/admin'],['Takvim','/admin/takvim'],['Randevular','/admin/randevular'],['Ürünler','/admin/urunler'],['Rezervasyonlar','/admin/rezervasyonlar'],['Servis ekipleri','/admin/servis-ekipleri'],['Hizmetler','/admin/hizmetler'],['Yorumlar','/admin/yorumlar'],['Site ayarları','/admin/site-ayarlari']];
+export default function AdminSidebar({current}:{current:string}){return <aside className="admin-sidebar"><Link className="brand" href="/"><span className="brand-mark">G</span><span>Güven Admin</span></Link><nav>{menu.map(([label,href])=><Link key={href} href={href} className={current===href?"selected":""}>{label}</Link>)}</nav><Link href="/">← Siteyi görüntüle</Link></aside>}

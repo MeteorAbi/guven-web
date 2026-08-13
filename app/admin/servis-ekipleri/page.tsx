@@ -1,0 +1,1 @@
+import AdminSection from"../AdminSection";export default function Page(){return <AdminSection title="Servis ekipleri" description="Aktif saha ekiplerini ve operasyon kapasitesini görüntüleyin." path="/admin/servis-ekipleri" endpoint="/admin/service-teams" kind="teams"/>}

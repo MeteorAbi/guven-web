@@ -1,0 +1,1 @@
+import AdminSection from"../AdminSection";export default function Page(){return <AdminSection title="Yorumlar" description="Müşteri değerlendirmelerini yayın öncesinde inceleyin." path="/admin/yorumlar" kind="reviews"/>}

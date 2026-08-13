@@ -1,0 +1,1 @@
+import AdminSection from"../AdminSection";export default function Page(){return <AdminSection title="Hizmetler" description="Servis formunda sunulan hizmetleri görüntüleyin." path="/admin/hizmetler" endpoint="/public/services" kind="services"/>}

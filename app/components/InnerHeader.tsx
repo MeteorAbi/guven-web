@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function InnerHeader(){return <header className="inner-site-header"><Link href="/" className="corporate-wordmark">GÜVEN SOĞUTMA</Link><nav><Link href="/hizmetler">Hizmetler</Link><Link href="/urunler">Tüm Ürünler</Link><Link href="/kurumsal">Kurumsal</Link><Link href="/iletisim">İletişim</Link></nav><div><Link href="/hesabim" aria-label="Hesabım"><i className="account-icon"/></Link><Link className="inner-service-link" href="/servis-randevusu">Servis Talebi</Link></div></header>}

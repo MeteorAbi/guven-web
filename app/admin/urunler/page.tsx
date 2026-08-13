@@ -1,0 +1,1 @@
+import AdminSection from"../AdminSection";export default function Page(){return <AdminSection title="Ürünler" description="Yayındaki ve taslaktaki ürünlerinizi yönetin." path="/admin/urunler" endpoint="/admin/products" kind="products"/>}

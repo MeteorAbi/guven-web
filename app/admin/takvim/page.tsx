@@ -1,0 +1,1 @@
+import AdminSection from"../AdminSection";export default function Page(){return <AdminSection title="Servis takvimi" description="Planlanan operasyonları tarih ve saat sırasıyla görüntüleyin." path="/admin/takvim" endpoint="/admin/appointments" kind="calendar"/>}

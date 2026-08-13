@@ -1,0 +1,1 @@
+import AdminSection from"../AdminSection";export default function Page(){return <AdminSection title="Rezervasyonlar" description="Ürün rezervasyon kayıtlarını tek merkezden yönetin." path="/admin/rezervasyonlar" kind="reservations"/>}
