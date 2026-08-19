@@ -33,7 +33,7 @@ export default function SiteFooter() {
   const hasContact = Boolean(settings?.phone || settings?.whatsapp || settings?.email || settings?.address);
 
   return (
-    <footer className="premium-corporate-footer">
+    <footer className="premium-corporate-footer footer-v2">
       <div className="footer-core">
         <section className="footer-identity" aria-labelledby="footer-brand">
           <Link id="footer-brand" className="footer-wordmark" href="/">GÜVEN SOĞUTMA</Link>
@@ -41,8 +41,9 @@ export default function SiteFooter() {
         </section>
 
         <nav className="footer-navigation" aria-label="Alt menü">
-          <div><h2>Keşfedin</h2><Link href="/urunler">Ürünler</Link><Link href="/hizmetler">Hizmetler</Link><Link href="/kurumsal">Kurumsal</Link></div>
+          <div><h2>Keşfedin</h2><Link href="/urunler">Ürünler</Link><Link href="/klima-secici">Klima Seçici</Link><Link href="/hizmetler">Hizmetler</Link><Link href="/uygulamalarimiz">Kurulumlarımız</Link><Link href="/kurumsal">Kurumsal</Link></div>
           <div><h2>Destek</h2><Link href="/servis-randevusu">Servis talebi</Link><Link href="/hesabim">Müşteri hesabı</Link><Link href="/iletisim">İletişim</Link></div>
+          <div><h2>Yasal</h2><Link href="/mesafeli-satis-sozlesmesi">Mesafeli Satış Sözleşmesi</Link><Link href="/cayma-hakki">Cayma Hakkı</Link><Link href="/uyelik-sozlesmesi">Üyelik Sözleşmesi</Link><Link href="/kvkk">Kişisel Verilerin Korunması</Link><Link href="/bilgi-toplumu-hizmetleri">Bilgi Toplumu Hizmetleri</Link></div>
         </nav>
 
         <section className={`footer-contact ${loaded ? "is-loaded" : "is-loading"}`} aria-labelledby="footer-contact-title" aria-busy={!loaded}>
@@ -63,7 +64,7 @@ export default function SiteFooter() {
         </div>
       </section>
 
-      <div className="footer-legal"><span>© {new Date().getFullYear()} Güven Soğutma</span><div><Link href="/kvkk">KVKK</Link><Link href="/gizlilik">Gizlilik</Link><Link href="/cerez-politikasi">Çerez Politikası</Link></div></div>
+      <div className="footer-legal"><span>© {new Date().getFullYear()} Güven Soğutma</span><span>Tüm hakları saklıdır.</span></div>
     </footer>
   );
 }

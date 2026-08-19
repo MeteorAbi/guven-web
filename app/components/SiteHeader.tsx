@@ -32,15 +32,16 @@ export default function SiteHeader() {
     <header className="premium-header">
       <div className="header-main">
         <nav className={`header-left-nav ${menuOpen ? "open" : ""}`} aria-label="Ana menü">
-          <Link href="/hizmetler">Hizmetler</Link>
           <span className="catalog-menu"><Link href="/urunler">Tüm Ürünler <b>⌄</b></Link><span className="catalog-dropdown"><small>ÜRÜN KATEGORİLERİ</small>{categories.map(category=><Link key={category.id} href={`/urunler/${category.slug}`}><span><strong>{category.name}</strong><em>{category.description||"Seçilmiş ürünleri inceleyin"}</em></span><b>{category._count.products} ürün&nbsp; →</b></Link>)}{!categories.length&&<span className="catalog-empty">Kategoriler yükleniyor…</span>}<Link className="all-products-link" href="/urunler">Tüm ürünleri görüntüle →</Link></span></span>
-          <Link href="/kurumsal">Kurumsal</Link>
-          <Link href="/iletisim">İletişim</Link>
+          <Link href="/uygulamalarimiz">Kurulumlarımız</Link>
+          <Link href="/klima-secici">Klima Seçici</Link>
+          <Link className="mobile-services-link" href="/hizmetler">Hizmetlerimiz</Link>
         </nav>
         <Link className="brand header-brand" href="/" aria-label="Güven Soğutma ana sayfa">
           <span>GÜVEN SOĞUTMA</span>
         </Link>
         <div className="header-actions">
+          <Link className="header-services" href="/hizmetler"><span>Hizmetlerimiz</span></Link>
           <Link className="service-request" href="/servis-randevusu"><span>Servis Talep Formu</span></Link>
           <button className="header-action" onClick={() => setSearchOpen(v => !v)} aria-expanded={searchOpen} aria-label="Arama"><i className="search-icon"/><span>Ara</span></button>
           <button className="header-action" type="button" onClick={()=>openAccount()} disabled={accountChecking} aria-label={accountChecking?"Oturum kontrol ediliyor":"Hesabım"}><i className="account-icon"/><span>Hesabım</span></button>
